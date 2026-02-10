@@ -1,0 +1,112 @@
+/* ===== RESET ===== */
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: black;
+  color: white;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* ===== HERO TEXT ===== */
+.hero-text {
+  position: fixed;
+  top: 8vh;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  z-index: 10;
+  pointer-events: none;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  margin: 0;
+}
+
+.hero-text h2 {
+  font-size: 1.2rem;
+  font-weight: 400;
+  margin: 0.4rem 0;
+  opacity: 0.9;
+}
+
+.hero-text p {
+  font-size: 0.95rem;
+  opacity: 0.75;
+}
+
+/* ===== OVERLAY TEXT (MID-ANIMATION) ===== */
+.overlay-text {
+  position: fixed;
+  opacity: 0;
+  color: white;
+  font-size: 0.95rem;
+  letter-spacing: 0.4px;
+  line-height: 1.5;
+  z-index: 9;
+  pointer-events: none;
+  transition: opacity 0.3s linear;
+  max-width: 260px;
+}
+
+.top-left {
+  top: 18vh;
+  left: 6vw;
+}
+
+.bottom-right {
+  bottom: 14vh;
+  right: 6vw;
+  text-align: right;
+}
+
+/* ===== SCROLL SECTION ===== */
+.scroll-section {
+  height: 400vh;
+  position: relative;
+}
+
+canvas {
+  position: sticky;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  background: black;
+  z-index: 1;
+}
+
+/* ===== CONTENT AFTER ANIMATION ===== */
+.content {
+  padding: 6rem 10vw 8rem;
+  background: black;
+  position: relative;
+  z-index: 5;
+}
+
+.content h2 {
+  font-size: 2rem;
+  margin-top: 4rem;
+}
+
+.content p,
+.content li {
+  max-width: 600px;
+  line-height: 1.7;
+  opacity: 0.85;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+  .hero-text h1 {
+    font-size: 2.2rem;
+  }
+
+  .overlay-text {
+    font-size: 0.85rem;
+    max-width: 200px;
+  }
+}
